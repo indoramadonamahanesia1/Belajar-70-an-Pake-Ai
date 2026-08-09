@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyWallet</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- NAVBAR -->
+        <header class="navbar">
+            <div class="logo">
+                <div class="logo-icon">P</div>
+                <span>Puncak Pay <br>
+                     <p style="font-size: 10px;">Selamat Datang: Dolize Store</p>
+                </span>
+
+            </div>
+
+            <div class="nav-right">
+                <button class="icon-btn">🔔</button>
+                <div class="profile">D</div>
+            </div>
+        </header>
+
+        <!-- MAIN -->
+        <main class="content">
+
+            <!-- SALDO -->
+            <section class="balance-card">
+
+                <div class="balance-top">
+                    <span>Saldo Anda</span>
+                    <span class="eye">◉</span>
+                </div>
+
+                <h1>Rp 1.000</h1>
+
+                <div class="wallet-id">
+                    ID Wallet: 82739102
+                </div>
+
+                <div class="balance-buttons">
+                    <button>
+                        <span>＋</span>
+                        Top Up
+                    </button>
+
+                    <button>
+                        <span>↗</span>
+                        Kirim
+                    </button>
+                </div>
+
+            </section>
+
+
+            <!-- INFORMASI -->
+            <section class="section">
+
+                <div class="section-title">
+                    <h2>Informasi</h2>
+                    <a href="#">Lihat semua</a>
+                </div>
+
+                <div class="info-card">
+
+                    <!-- Bagian Video & Teks Menyatu -->
+                    <div class="video-box">
+                        <video id="infoVideo" style="width: 100%; height: 100%; object-fit: cover; cursor: pointer;" autoplay muted loop>
+                             <source src="snaptik_7499417150369615112_hd.mp4" type="video/mp4">
+                             Browser kamu tidak mendukung tag video.
+                        </video>
+                        
+                        <div class="info-text-overlay">
+                            <span class="info-label-overlay">INFO TERBARU</span>
+                            <h3>Selamat datang di Puncak Pay</h3>
+                            <p>
+                                Nikmati berbagai fitur pembayaran dengan mudah dan cepat.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- USER ONLINE -->
+            <section class="section">
+
+                <div class="section-title">
+                    <h2>Pengguna</h2>
+                </div>
+
+                <div class="users">
+
+                    <div class="user-card">
+                        <div class="user-icon online">
+                            ●
+                        </div>
+
+                        <div>
+                            <span>Online</span>
+                            <strong>3</strong>
+                        </div>
+                    </div>
+
+
+                    <div class="user-card">
+                        <div class="user-icon offline">
+                            ●
+                        </div>
+
+                        <div>
+                            <span>Offline</span>
+                            <strong>5</strong>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MENU CEPAT -->
+            <section class="section">
+
+                <div class="section-title">
+                    <h2>Menu Cepat</h2>
+                </div>
+
+                <div class="quick-menu">
+
+                    <button>
+                        <div class="menu-icon purple">＋</div>
+                        <span>Top Up</span>
+                    </button>
+
+                    <button>
+                        <div class="menu-icon blue">↗</div>
+                        <span>Kirim</span>
+                    </button>
+
+                    <button>
+                        <div class="menu-icon orange">▤</div>
+                        <span>Riwayat</span>
+                    </button>
+
+                    <button>
+                        <div class="menu-icon green">♧</div>
+                        <span>Scan</span>
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- BOTTOM NAVIGATION -->
+        <nav class="bottom-nav">
+
+            <a href="#" class="nav-item active">
+                <div>⌂</div>
+                <span>Beranda</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <div>▣</div>
+                <span>Wallet</span>
+            </a>
+
+            <a href="#" class="nav-item">
+                <div>⚙</div>
+                <span>Setting</span>
+            </a>
+
+        </nav>
+
+    </div>
+
+    <!-- JavaScript agar video bisa di-unmute/pause saat diklik -->
+    <script>
+        const video = document.getElementById('infoVideo');
+        video.addEventListener('click', function() {
+            if (video.muted) {
+                video.muted = false;
+            } else {
+                if (video.paused) { video.play(); } else { video.pause(); }
+            }
+        });
+    </script>
+
+</body>
+</html>
